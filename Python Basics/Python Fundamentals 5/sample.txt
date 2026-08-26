@@ -1,0 +1,4 @@
+1 This is a demo file
+to store some wwords
+for the python activity
+that is to be solved by us.
